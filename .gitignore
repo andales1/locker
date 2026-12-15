@@ -1,0 +1,7 @@
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+data/outbox.log
+.DS_Store
+.env
